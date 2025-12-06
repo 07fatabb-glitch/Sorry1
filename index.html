@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اعتذار</title>
+
+  <style>
+    body {
+      background: #f9f1f4;
+      font-family: "Arial", sans-serif;
+      padding: 30px;
+      text-align: center;
+      color: #333;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      max-width: 400px;
+      margin: auto;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #d36a7b;
+      margin-bottom: 10px;
+    }
+    p {
+      line-height: 1.8;
+      font-size: 18px;
+    }
+    iframe {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 20px;
+      aspect-ratio: 16 / 9;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>أنا آسفة ❤️</h1>
+
+  <p>
+    بدي بس اعتذر على الي صار
+    بس اعرف ان محدا بيجي قد معزتك عندي
+    انت اغلى واحد عندي عصومة ئلبي 
+    صح انا لهلق بتذكرهم بس والله بس بالقبيحة وبعرف قلبك ما بده اتذكرهم لا بالقبيحة ولا بالمنيحة بس سيرة واتذكرت، واسفة على قبل مبارح بليل بس ماني متذكرة كيف نمت ولا اشي يعني لا تواخذني واعذرني ع ذاكرتي
+    واخرا بقلك انا كتير خايفة اخسرك، ولو حابب انك تروح وتتركني فا روح بلطف ولا تقسي علي، لاني بعرف انا محدا بيتحملني، حتى انت يمكن
+    ،بحبك قلبي وبعتذر كمان مرا🤍
+  </p>
+
+  <!-- ⭐ تضمين فيديو اليوتيوب بالطريقة الصحيحة -->
+  <iframe 
+    src="https://www.youtube.com/embed/X2MsuzW913s"
+    title="YouTube video player"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+
+</div>
+
+<!-- 🔐 كود كلمة المرور -->
+<script>
+  const PASSWORD = "ايكادولي"; // غيريها إذا بدك
+
+  if (localStorage.getItem('access_granted') !== 'yes') {
+    const entered = prompt("أدخل كلمة المرور:");
+
+    if (entered === PASSWORD) {
+      localStorage.setItem('access_granted', 'yes');
+    } else {
+      document.body.innerHTML =
+        "<h2 style='padding:20px;font-family:Arial;'>كلمة مرور خاطئة ❌</h2>";
+    }
+  }
+</script>
+
+</body>
+</html>
